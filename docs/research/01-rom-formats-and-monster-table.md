@@ -180,6 +180,7 @@ Format: `u32 count = 438`, then **438 records of 132 bytes**.
                                         (LATER: rare drop item, §80)
 +0x08  u16   EXPERIENCE given
 +0x0A  u16   flag, values {0, 1, 3}
+                                        (this is not a flag, it's part of the EXP value. see data from the metal slime or bosses)
 +0x0C  u16   GOLD given
 +0x0E  u16   constant 0
 +0x10  u16   ?
